@@ -1,0 +1,8 @@
+2026-06-17 15:54:53,526 - model_building - ERROR - File not found: params.yaml
+2026-06-17 15:54:53,529 - model_building - ERROR - Failed to complete the model building process: [Errno 2] No such file or directory: 'params.yaml'
+2026-06-17 15:56:24,904 - model_building - DEBUG - Parameters retrieved from dvclive/params.yaml
+2026-06-17 15:56:25,118 - model_building - DEBUG - Data loaded from ./data/processed/train_tfidf.csv with shape (4152, 36)
+2026-06-17 15:56:25,128 - model_building - DEBUG - Initializing RandomForest model with parameters: {'n_estimators': 22, 'random_state': 2}
+2026-06-17 15:56:25,129 - model_building - DEBUG - Model training started with 4152 samples
+2026-06-17 15:56:25,438 - model_building - DEBUG - Model training completed
+2026-06-17 15:56:25,450 - model_building - DEBUG - Model saved to models/model.pkl
